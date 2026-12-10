@@ -1,5 +1,7 @@
 # Mildmay Down Detector
 
+The Mildmay is my fastest way to get home. Not if it's down though...
+
 Every 5 minutes from 4pm to 6pm (London time) on weekdays, checks the TfL API for the Mildmay
 line and sends a push notification via [ntfy](https://ntfy.sh) when the status **changes**.
 No dependencies beyond Python 3.9+.
