@@ -1,0 +1,5 @@
+config.env
+state.json
+state.tmp
+check.log
+__pycache__/
